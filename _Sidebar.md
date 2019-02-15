@@ -10,10 +10,10 @@
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-HALL-%5D">[ HALL ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-EVIL-CON-%5D">[ EVIL CON ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-MAGIC-SHOP-%3F-%5D">[ MAGIC SHOP ? ]</a></li>
-    </ul>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-SHARK-TANK-%5D">[ SHARK TANK ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-COMMAND-CENTER-%5D">[ COMMAND CENTER ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-GYM-%5D">[ GYM ]</a></li>
+       </ul>
 </ul>
 </li>
 <ul> []
