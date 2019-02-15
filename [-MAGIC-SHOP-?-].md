@@ -1,1 +1,1 @@
-You walk into a small room.  There is a strange man with a beard sitting alone at a table.  He looks up at you and yells "Ach!  A new customer!  Please come in and see what I've got".  You sit down across the table from him. "Ya wanna see a magic trick!" he says, "Alright, think of a "
+You walk into a small room.  There is a strange man with a beard sitting alone at a table.  He looks up at you and yells "Ach!  A new customer!  Please come in and see what I've got".  You sit down across the table from him. "Ya wanna see a magic trick!" he says, "Alright, think of a " WIP
