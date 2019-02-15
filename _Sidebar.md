@@ -3,10 +3,15 @@
 </ul> 
 <ul> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-LORE-MASTER-OF-ROOMS-%5D">[ LORE MASTER OF ROOMS ]</a>
 </ul>
+<ul>
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-LAB-%5D">[ LAB ]</a></li>
+      <li><a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-BAR%3F-%5D">[ BAR ? ]</a></li>
+      <li><a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-HALL-%5D">[ HALL ]</a></li>
+      <li><a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-EVIL-CON-%5D">[ EVIL CON ]</a></li>
+      <li><a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-MAGIC-SHOP-%3F-%5D">[ MAGIC SHOP ? ]</a></li>
     </ul>
+</ul>
 </li>
 <ul> []
 </ul>
