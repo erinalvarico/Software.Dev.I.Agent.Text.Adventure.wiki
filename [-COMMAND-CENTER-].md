@@ -1,1 +1,1 @@
-to-be-updated
+You crawl through the hatch in the bar and arrive in a command center.  There are screens on the walls that show footage of each room.  There are control panels on the walls covered in switches.  Each switch controls some aspect of the base.  You read some... [RELEASE SHARKS], [ACTIVATE 'BAR'], [ORDER PIZZA], [DEADLY NEUROTOXIN].  You decide it's best not to touch anything.  There is a small book on a table in the center of the room.  You pick up the book only to find it is a comic book.
