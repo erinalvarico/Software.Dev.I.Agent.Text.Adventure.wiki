@@ -13,14 +13,10 @@
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-SHARK-TANK-%5D">[ SHARK TANK ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-COMMAND-CENTER-%5D">[ COMMAND CENTER ]</a></li>
       <li> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-GYM-%5D">[ GYM ]</a></li>
-       </ul>
+      </ul>
 </ul>
-</li>
-<ul> []
+<ul> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-STORYLINE-%5D">[ STORYLINE ]</a></li>
 </ul>
-<ul> []
-</ul>
-
-</ul>
+<ul> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-DEVELOPER'S-NOTES-%5D">[ DEVELOPER'S NOTES ]</a></li>
 </ul>
 </ul>
