@@ -1,1 +1,1 @@
-to-be-updated
+You enter the gym.  It is full of people.  Everyone is showing off to each other, bragging about how much they can lift.  They are so focused on showing off, that nobody notices you as you enter the room.
