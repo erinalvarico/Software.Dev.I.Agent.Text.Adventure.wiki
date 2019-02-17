@@ -1,1 +1,1 @@
-to-be-updated
+You enter the hall.  It is a grand hallway lined with several doors.  Where will you explore next?
