@@ -1,1 +1,1 @@
-To-be-updated
+You enter the evil conference room.  There is a long, grand table that spans the entire length of the hall.  On the wall there is a screen that displays a photo of you as well as a brief description of your past.  There is a glass of champagne in front of each chair.  There is a man collapsed in a chair with an empty glass in his hand.  
