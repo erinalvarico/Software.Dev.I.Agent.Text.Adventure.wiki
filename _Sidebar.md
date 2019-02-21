@@ -1,5 +1,7 @@
 **[ A G E N T ] W i k i**
+<style>
 #link { color: #0000FF; }
+</style>
 <ul> <a id="link" href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki">[ HOME ]</a>
 </ul> 
 <ul> <a href="https://github.com/erinalvarico/Software.Dev.I.Agent.Text.Adventure/wiki/%5B-LORE-MASTER-OF-ROOMS-%5D">[ LORE MASTER OF ROOMS ]</a>
